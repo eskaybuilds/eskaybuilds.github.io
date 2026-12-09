@@ -1,0 +1,54 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0k8tcqk5y2yl6.js"
+3:I[22016,["$2"],""]
+4:I[25648,["$2"],"ThemeToggle"]
+5:I[43162,["$2"],"SiteMenu"]
+6:"/_next/static/chunks/3qfy96eoyh-ek.js"
+7:I[39756,["$6"],"default"]
+8:I[37457,["$6"],"default"]
+17:"ViewportBoundary"
+18:I[97367,["$6"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$6"],"$19"]
+1b:"$Sreact.suspense"
+:HL["/_next/static/chunks/0-jx3lw8r_8a_.css","style"]
+a:X
+d:X
+d:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","article",null,{"className":"py-12 sm:py-16","children":["$L11","$L12","$L13","$L14"]}],null,"$L15"]}],"p":"$@16","v":null,"s":"$a"}}]]
+e:[["children",{"s":{"n":"slug","t":"d","k":"example","s":[]},"h":65632,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@f","v":"$d","s":"$a"},"c":"$Q10"}]]
+b:[["children",{"s":"blog","h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@c","v":"$d","s":"$a"},"c":"$Qe"}]]
+0:{"t":{"t":{"s":"","h":131152,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0-jx3lw8r_8a_.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/0k8tcqk5y2yl6.js","async":true}]],["$","html",null,{"lang":"en","className":"LINzvG_variable Cc4kyG_variable antialiased","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var t=localStorage.getItem(\"theme\");if(t)document.documentElement.dataset.theme=t}catch(e){}"}}]}],["$","body",null,{"className":"bg-background font-sans text-foreground","children":[["$","a",null,{"href":"#main","className":"sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-10 focus:bg-surface focus:px-3 focus:py-2","children":"Skip to content"}],["$","header",null,{"className":"border-b border-line","children":["$","div",null,{"className":"mx-auto flex max-w-3xl items-center justify-between gap-6 px-5 py-4","children":[["$","$L3",null,{"href":"/","className":"font-serif text-lg","children":"Sikiru Razak"}],["$","div",null,{"className":"flex items-center gap-1","children":[["$","$L4",null,{}],["$","$L5",null,{"name":"Sikiru Razak","index":[{"label":"Home","href":"/"},{"label":"Work","href":"/work"},{"label":"Projects","href":"/projects"},{"label":"Library","href":"/library"},{"label":"About","href":"/about"},{"label":"Contact","href":"/#contact"}],"links":[{"label":"Email","href":"mailto:sikirurazak1@gmail.com"},{"label":"GitHub","href":"https://github.com/eskaybuilds"},{"label":"LinkedIn","href":"https://www.linkedin.com/in/sikiru-razak/"},{"label":"X","href":"https://x.com/hey_eskay"}],"tagline":"Senior Product Engineer, fintech","location":"Lagos, Nigeria"}]]}]]}]}],["$","main",null,{"id":"main","className":"mx-auto max-w-3xl px-5","children":["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}],["$","footer",null,{"className":"border-t border-line","children":["$","div",null,{"className":"mx-auto flex max-w-3xl flex-wrap justify-between gap-4 px-5 py-8 text-sm text-muted","children":[["$","p",null,{"children":["© ",2026," Sikiru Razak"]}],["$","ul",null,{"className":"flex flex-wrap gap-5","children":[["$","li",null,{"children":["$","a",null,{"href":"mailto:sikirurazak1@gmail.com","className":"hover:text-foreground","children":"Email"}]}],[["$","li","https://github.com/eskaybuilds",{"children":["$","a",null,{"href":"https://github.com/eskaybuilds","rel":"noopener","className":"hover:text-foreground","children":"GitHub"}]}],["$","li","https://www.linkedin.com/in/sikiru-razak/",{"children":["$","a",null,{"href":"https://www.linkedin.com/in/sikiru-razak/","rel":"noopener","className":"hover:text-foreground","children":"LinkedIn"}]}],["$","li","https://x.com/hey_eskay",{"children":["$","a",null,{"href":"https://x.com/hey_eskay","rel":"noopener","className":"hover:text-foreground","children":"X"}]}]]]}]]}]}]]}]]}]]}],"p":"$@9","v":null,"s":"$a"},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Post title | Sikiru Razak"}],["$","meta","1",{"name":"description","content":"One or two sentences shown in the post list and in link previews."}],"$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a"]}]}],null]}],"$L2b"]}],"p":"$@2c","v":null,"s":"$a"}},"a":"$@2d","u":"$@2e","b":"5C7cRGM0Y3KQFoL1xBnIn"}
+2f:I[97367,["$6"],"OutletBoundary"]
+31:I[27201,["$6"],"IconMark"]
+11:["$","$L3",null,{"href":"/blog","className":"py-2 text-sm text-link hover:underline","children":"← All posts"}]
+12:["$","p",null,{"className":"mt-8 font-mono text-xs uppercase tracking-widest text-muted","children":["$","time",null,{"dateTime":"2026-11-12","children":"12 Nov 2026"}]}]
+13:["$","h1",null,{"className":"mt-2 text-3xl tracking-tight sm:text-4xl","children":"Post title"}]
+14:["$","div",null,{"className":"prose mt-10 max-w-none","children":["\n",["$","p",null,{"children":"Write the post here in Markdown."}],"\n",["$","h2",null,{"children":"A heading"}],"\n",["$","ul",null,{"children":["\n",["$","li",null,{"children":"A list item"}],"\n"]}]]}]
+15:["$","$L2f",null,{"children":["$","$1b",null,{"name":"Next.MetadataOutlet","children":"$@30"}]}]
+1c:["$","meta","2",{"name":"author","content":"Sikiru Razak"}]
+1d:["$","meta","3",{"name":"robots","content":"noindex"}]
+1e:["$","link","4",{"rel":"canonical","href":"https://eskaybuilds.github.io/blog/example/"}]
+1f:["$","meta","5",{"property":"og:title","content":"Post title"}]
+20:["$","meta","6",{"property":"og:description","content":"One or two sentences shown in the post list and in link previews."}]
+21:["$","meta","7",{"property":"og:url","content":"https://eskaybuilds.github.io/blog/example/"}]
+22:["$","meta","8",{"property":"og:image","content":"https://eskaybuilds.github.io/opengraph-image.png"}]
+23:["$","meta","9",{"property":"og:type","content":"article"}]
+24:["$","meta","10",{"property":"article:published_time","content":"2026-11-12"}]
+25:["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}]
+26:["$","meta","12",{"name":"twitter:title","content":"Post title"}]
+27:["$","meta","13",{"name":"twitter:description","content":"One or two sentences shown in the post list and in link previews."}]
+28:["$","meta","14",{"name":"twitter:image","content":"https://eskaybuilds.github.io/opengraph-image.png"}]
+29:["$","link","15",{"rel":"icon","href":"/icon.svg?icon.0v-wy-owaqqtw.svg","sizes":"any","type":"image/svg+xml"}]
+2a:["$","$L31","16",{}]
+2b:["$","meta",null,{"name":"next-size-adjust","content":""}]
+a:300
+30:null
+2e:true
+a:C
+2d:0
+f:"$undefined"
+c:"$undefined"
+9:"$undefined"
+2c:"$undefined"
+16:"$undefined"
